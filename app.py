@@ -1,0 +1,10 @@
+import streamlit as st
+st.title("welcome to sri indu college")
+st.header("welcome to sri indu college")
+st.subheader("welcome to sri indu college")
+st.write("welcome to sri indu college")
+name=st.text_input("what is your name?")
+age=st.number_input("what is your age?")
+text=st.text_area("write about your self")
+st.button("follow")
+st.button("submit")
